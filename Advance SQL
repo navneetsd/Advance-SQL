@@ -106,9 +106,7 @@ BEGIN
 END$$
 DELIMITER ;
 
--- Test: Delete ProductID = 2
 DELETE FROM Products WHERE ProductID = 2;
 
--- Check archive
 SELECT * FROM ProductArchive;
 
